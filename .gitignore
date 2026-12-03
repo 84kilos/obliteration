@@ -1,0 +1,12 @@
+/build/
+/deps/
+/ObliterationCombatData/
+*.exe
+*.dll
+*.asi
+*.a
+*.o
+*.pdb
+*.zip
+*.7z
+*.log
